@@ -1,8 +1,5 @@
 Here are some of CamLee27's Projects!
 
-<h1>Hi, I'm Cam!</h1>
-
-<h2>👨‍💻 Here Are Some Of My Projects:</h2>
 
 - Vulnerability and Risk Management - Project Link
 - DDoS - Project Link
@@ -14,9 +11,6 @@ Here are some of CamLee27's Projects!
 - Web Development and Server Management - Project Link
 - Building a Network - Project Link
 
-<h2>Certifications</h2>
-
-<h2> 🤳 Connect with me:</h2>
 
 <!--Here are some ideas to get started:
 
