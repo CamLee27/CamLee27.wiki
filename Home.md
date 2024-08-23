@@ -1,15 +1,14 @@
 Here are some of CamLee27's Projects!
 
-
-- Vulnerability and Risk Management - Project Link
-- DDoS - Project Link
-- Malware Threats - Project Link
-- Scanning Networks - Project Link
-- SQL Database Creation for Sports League and Video Game - Project Link
-- AWS S3 Static Website and Server Site - Project Link
-- AWS Networking VPC - Project Link
-- Web Development and Server Management - Project Link
-- Building a Network - Project Link
+- Vulnerability and Risk Management - Link
+- DDoS - Link
+- Malware Threats - Link
+- Scanning Networks - Link
+- SQL Database Creation for Sports League and Video Game - Link
+- AWS S3 Static Website and Server Site - Link
+- AWS Networking VPC - Link
+- Web Development and Server Management - Link
+- Building a Network - Link
 
 
 <!--Here are some ideas to get started:
